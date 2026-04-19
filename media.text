@@ -1,0 +1,216 @@
+Project: Premium Full-Service Media Production House Portfolio
+
+================================================================
+THE ONE THING PEOPLE WILL REMEMBER
+================================================================
+A full-screen Before/After Color Grading slider AS THE HERO.
+Visitors don't read about the skill — they experience it in the
+first 3 seconds. Everything else on the site builds on that moment.
+
+================================================================
+COLOR PALETTE — STRICT
+================================================================
+Void:        #050505  — main background, all dark surfaces
+Surface:     #0F0F0F  — cards, raised elements, navbar fill
+Border:      #1A1A1A  — dividers, card borders
+Primary:     #F5F5F0  — headlines, primary text
+Secondary:   #888880  — body copy, captions, metadata
+Film Tone:   #C8A882  — THE accent. Warm, cinematic, craft-referencing.
+                        Used ONLY on: CTAs, hover states, active elements,
+                        the slider handle, and key highlights.
+
+RATIO: 75% void/surface · 20% white text · 5% film tone
+The moment you see #C8A882 on this site — your eye goes there.
+Guard it. Never use it decoratively.
+
+================================================================
+TYPOGRAPHY — NON-NEGOTIABLE
+================================================================
+Display:  Canela (CDN: use "freight-display-pro" via Adobe or
+          fallback to "Playfair Display" from Google Fonts)
+          — Editorial, film-adjacent, luxurious. For all H1, H2.
+Body:     DM Sans (Google Fonts)
+          — Clean, precise, modern. For all body copy and UI.
+Mono:     DM Mono (Google Fonts)
+          — For labels, metadata, technical readouts.
+
+Headlines: Canela, 400 weight, tight tracking (-2px to -3px)
+Labels: DM Mono, 11px, uppercase, letter-spacing 3px, #888880
+Body: DM Sans, 15-16px, #888880, line-height 1.8
+
+NEVER use: Inter, Roboto, Arial, or any system font.
+
+================================================================
+LOADING SEQUENCE (first thing user sees)
+================================================================
+Build a 1.8 second film slate loading screen:
+- Black background
+- Center: a film countdown circle animating from 3 to 1
+- Below: "FRAME ONE STUDIO" in DM Mono 12px, letter-spacing 6px
+- At 1.8s: slate cuts to white flash (30ms) then site reveals
+- Site elements stagger in: navbar (0ms) → hero text (200ms)
+  → slider (400ms) → CTA (600ms)
+This is the cinematic first impression. Execute it precisely.
+
+================================================================
+GLOBAL DETAILS
+================================================================
+- Custom cursor: small thin crosshair (16px) in #C8A882
+  On hoverable elements: crosshair expands to 40px with slow fill
+- Grain texture overlay: subtle SVG noise at 3% opacity over hero
+- All transitions: cubic-bezier(0.16, 1, 0.3, 1) — heavy, deliberate
+- Scroll behavior: smooth
+- No border-radius anywhere except pill buttons (999px)
+- Everything else: sharp corners. This is a studio, not a startup.
+
+================================================================
+NAVIGATION
+================================================================
+- Fixed top. Starts fully transparent.
+- On scroll past 80px: background becomes #0F0F0F,
+  bottom border: 0.5px solid #1A1A1A
+- NO glassmorphism. NO blur. Clean and confident.
+- Left: "F1" monogram in Canela 20px, color #F5F5F0
+- Center: WORK · SERVICES · COLOR LAB · ABOUT in DM Mono 11px #888880
+- Right: "Start a Project" — sharp rectangle button,
+  background #C8A882, color #050505, DM Sans 12px font-weight 500
+  Hover: background #F5F5F0
+
+================================================================
+SECTION 1 — HERO (The Color Lab Slider)
+================================================================
+This is not a video background. Lead with the product.
+
+Full viewport height (100vh). Two zones:
+
+LEFT ZONE (55% width):
+- The Before/After Color Grading Slider
+- Full height, edge to edge on left side
+- Left half: desaturated, flat, LOG-style image (#888 toned)
+- Right half: rich, color-graded cinematic image (warm tones)
+- Draggable handle: thin vertical line, #C8A882 color,
+  circular grab point with "◀ ▶" icon
+- Label top-left: "RAW LOG" in DM Mono 10px #888880
+- Label top-right: "COLOR GRADED" in DM Mono 10px #C8A882
+- Drag works on both mouse and touch
+
+RIGHT ZONE (45% width):
+- Vertically centered content
+- Overline: "FRAME ONE STUDIO" in DM Mono 11px #C8A882 letter-spacing 4px
+- H1: "Vision.\nCaptured.\nRefined." in Canela 72px #F5F5F0
+  Each word on its own line. Staggered reveal on load.
+- Body: "Full-scale production from first frame to final grade."
+  DM Sans 15px #888880
+- CTA button: "Start a Project →"
+  Sharp rectangle, background #C8A882, color #050505
+  Hover: scale(1.02), background #F5F5F0
+
+================================================================
+SECTION 2 — WORK (Filterable Portfolio Grid)
+================================================================
+- Section label: "SELECTED WORK" in DM Mono 11px #888880
+- Filter tabs: ALL · COMMERCIAL · PHOTOGRAPHY · POST-PRODUCTION
+  Active tab: bottom border 1px #C8A882, color #F5F5F0
+  Inactive: color #888880, no border
+- Grid: 3 columns desktop, 2 tablet, 1 mobile
+  Gap: 2px (ultra tight — feels like a film contact sheet)
+- Project cards: aspect-ratio 16/9, background #0F0F0F
+  Hover: scale(1.02), overlay appears with:
+  · Play icon (thin circle + triangle) in #F5F5F0
+  · Project title in Canela 18px bottom-left
+  · Category label in DM Mono 10px #C8A882 bottom-left
+- Use React state for filtering with smooth layout transition
+- Lazy load all images
+
+================================================================
+SECTION 3 — SERVICES
+================================================================
+- Section label: "WHAT WE DO" in DM Mono 11px #888880
+- Left: large Canela headline "Craft at\nevery stage."
+  72px, #F5F5F0, tight tracking
+- Right: three service blocks stacked vertically
+  Each block: thin top border #1A1A1A, padding 24px 0
+  · Icon: Lucide React (Camera, Film, Wand2) in #C8A882 20px
+  · Title: DM Sans 18px font-weight 500 #F5F5F0
+  · Description: DM Sans 14px #888880
+  · "Learn more →" in DM Mono 11px #C8A882
+
+  SERVICES:
+  · Production — Camera, Film, Lighting & Direction
+    "From concept to camera. We build the visual language 
+     of your brand from the ground up."
+  · Photography — Camera icon
+    "Editorial, commercial, and product photography 
+     that stops the scroll and holds the gaze."
+  · Color Grading — Wand2 icon
+    "Your footage transformed. LOG to cinematic in hands 
+     that have graded 200+ commercial projects."
+
+================================================================
+SECTION 4 — PROCESS
+================================================================
+- Full width dark section, background #0A0A0A
+- Four steps in a horizontal row with connecting thin lines
+- Each step: number in DM Mono 48px #1A1A1A (huge, background-like)
+  Title in DM Sans 14px font-weight 500 #F5F5F0
+  Description in DM Sans 13px #888880
+- Steps: 01 Brief → 02 Production → 03 Post → 04 Deliver
+- On scroll: steps reveal left to right with 150ms stagger
+
+================================================================
+SECTION 5 — CONTACT
+================================================================
+- Section label: "START A PROJECT" in DM Mono 11px #888880
+- Left: Canela headline "Let's make\nsomething\nunforgettable."
+- Right: Project inquiry form
+  All inputs: background transparent, border-bottom 0.5px #1A1A1A only
+  (no full border boxes — clean, editorial feel)
+  On focus: border-bottom color shifts to #C8A882
+  
+  FIELDS:
+  · Name (text input)
+  · Email (text input)
+  · Service Interest (multi-select pills: Video · Photo · Color)
+    Pills toggle on click: inactive #1A1A1A bg, active #C8A882 bg
+  · Budget Range (styled select dropdown):
+    Under $5k / $5k–$15k / $15k–$50k / $50k+
+  · Project Brief (textarea, 4 rows)
+  · Submit: full-width sharp button "Send Brief →"
+    Background #C8A882, color #050505, DM Sans 14px
+
+================================================================
+FOOTER
+================================================================
+- Minimal. Background #050505, top border 0.5px #1A1A1A
+- Left: "F1" monogram + "Frame One Studio" in DM Sans 13px #888880
+- Center: Instagram · Vimeo · LinkedIn (icon links, #888880 → #F5F5F0 hover)
+- Right: "Back to Top ↑" in DM Mono 11px #888880
+- Bottom line: "© 2026 Frame One Studio. All rights reserved."
+  DM Mono 11px #1A1A1A
+
+================================================================
+TECHNICAL REQUIREMENTS
+================================================================
+Framework: React + Tailwind CSS
+Animations: Framer Motion
+  - Page load: film slate sequence (see Loading Sequence above)
+  - Scroll reveals: staggered, one per section — NOT on every element
+  - The Color Lab slider: mouse + touch drag events
+  - Filter grid: Framer Motion layout animations
+Responsiveness:
+  - Hero: stacks vertically on mobile (slider top, text bottom)
+  - Grid: 3col → 2col → 1col
+  - Services: side-by-side → stacked
+Performance:
+  - Lazy load all images and video
+  - Slider images: load both, clip with CSS (no JS image swap)
+
+================================================================
+FINAL RULE
+================================================================
+Every decision answers one question:
+"Does this feel like it was made by the best production house
+in the city — or does it look like a template?"
+
+If it looks like a template, change it.
+================================================================
